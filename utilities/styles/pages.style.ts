@@ -123,7 +123,7 @@ export const pageStyles = new Estyle()
     proofGrid: { display: "grid", gridTemplateColumns: "1.2fr repeat(4, 1fr)", alignItems: "center", gap: 28, color: "var(--muted)" },
     proofLabel: { fontSize: 12, fontWeight: 700, lineHeight: 1.5 },
     wordmark: { fontSize: 16, fontWeight: 800, letterSpacing: "-.03em", textAlign: "center", opacity: .68 },
-    productGrid: { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 18 },
+    productGrid: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 18 },
     productCard: { minHeight: 440, display: "flex", flexDirection: "column", padding: 12, overflow: "hidden" },
     productVisual: { minHeight: 215, position: "relative", padding: 20, borderRadius: 19, backgroundColor: "var(--surface-soft)", overflow: "hidden" },
     productVisualDark: { backgroundColor: "#14261f", color: "#f5f8f1" },

@@ -15,7 +15,7 @@ export function Footer() {
           <nav aria-label="Product links">
             <h2 className={s.classes.footerTitle}>Products</h2>
             <div className={s.classes.footerLinks}>
-              <Link href="/products#nexflow">NexFlow</Link><Link href="/products#nexconnect">NexConnect</Link><Link href="/products#nexguard">NexGuard</Link>
+              <Link href="/products#merchantcore">MerchantCore</Link><Link href="/products#thesisflow">ThesisFlow</Link>
             </div>
           </nav>
           <nav aria-label="Company links">

@@ -9,7 +9,7 @@ import { pageStyles as s } from "@/utilities/styles/pages.style";
 
 export const metadata: Metadata = {
   title: "Products",
-  description: "Explore NexFlow, NexConnect, and NexGuard: connected products for operations, integrations, and governance.",
+  description: "Explore MerchantCore and ThesisFlow: focused products for merchant operations and academic writing.",
 };
 
 export default function ProductsPage() {
@@ -18,8 +18,8 @@ export default function ProductsPage() {
       <section className={s.classes.pageHero} aria-labelledby="products-page-title">
         <div className={c.classes.container}>
           <p className={c.classes.eyebrow}>The NexSal product suite</p>
-          <h1 id="products-page-title" className={s.classes.pageHeroTitle}>One system. Three ways to move better.</h1>
-          <p className={s.classes.pageHeroCopy}>Modular products that solve today’s bottleneck and create a stronger operating foundation for tomorrow.</p>
+          <h1 id="products-page-title" className={s.classes.pageHeroTitle}>Two products. Built for real work.</h1>
+          <p className={s.classes.pageHeroCopy}>Focused systems that remove friction from daily operations and long-form academic work.</p>
         </div>
       </section>
       <section className={c.classes.sectionCompact} aria-label="NexSal products">

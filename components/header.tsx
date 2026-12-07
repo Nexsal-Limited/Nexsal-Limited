@@ -10,7 +10,7 @@ import { products } from "@/utilities/content";
 import { componentStyles as c } from "@/utilities/styles/components.style";
 import { navigationStyles as s } from "@/utilities/styles/navigation.style";
 
-const productIcons = [Layers, Network, Shield];
+const productIcons = [Layers, Network];
 
 export function Header() {
   const pathname = usePathname();

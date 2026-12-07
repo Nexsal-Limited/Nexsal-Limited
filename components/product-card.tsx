@@ -11,7 +11,7 @@ function ProductVisual({ type }: { type: Product["visual"] }) {
     return <div className={s.classes.miniWindow} aria-hidden="true"><div className={s.classes.miniTop}><span /><span /><span /></div><div className={s.classes.miniRows}><span /><span /><span /><span /></div></div>;
   }
   if (type === "nodes") {
-    return <div className={s.classes.nodes} aria-hidden="true"><span>CRM</span><span>API</span><span>DATA</span></div>;
+    return <div className={s.classes.nodes} aria-hidden="true"><span>OUTLINE</span><span>CITE</span><span>TRACK</span></div>;
   }
   return <div className={s.classes.shield} aria-hidden="true"><Shield className={c.classes.icon} /></div>;
 }

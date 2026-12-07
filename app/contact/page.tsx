@@ -8,7 +8,7 @@ import { pageStyles as s } from "@/utilities/styles/pages.style";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Talk to NexSal about connected operations, integrations, governance, or a custom digital product.",
+  description: "Talk to NexSal about merchant operations, academic writing tools, or a custom digital product.",
 };
 
 export default function ContactPage() {

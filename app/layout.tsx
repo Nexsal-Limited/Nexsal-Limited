@@ -13,7 +13,7 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space
 export const metadata: Metadata = {
   metadataBase: new URL("https://nexsal.org"),
   title: { default: "NexSal | Connected systems for modern business", template: "%s | NexSal" },
-  description: "NexSal designs connected products for operations, integrations, and governance so ambitious teams can move with clarity.",
+  description: "NexSal designs focused digital products for ambitious teams — from merchant operations to academic writing.",
   keywords: ["business software", "workflow automation", "systems integration", "operations platform", "NexSal", "NexSal Limited", "nexsal limited", "NexSal Limited SL", "NexSal Sierra Leone", "SL digital companies", "Sierra leone digital companies"],
   openGraph: {
     title: "NexSal | Connected systems for modern business",
@@ -24,8 +24,7 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: '/'
-  }
-  
+  },
   robots: { index: true, follow: true },
 };
 

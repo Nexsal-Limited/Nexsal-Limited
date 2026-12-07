@@ -34,7 +34,7 @@ export default function AboutPage() {
           <div className={s.classes.storyCopy}>
             <p>NexSal began with a simple observation: teams rarely need more software. They need the software they already use to behave like <strong>one coherent system</strong>.</p>
             <p>We bring product strategy, interface design, and software engineering into one close-working practice. That lets us solve the operational problem, not just decorate its symptoms.</p>
-            <p>Today, our focus is building modular products that help growing organizations coordinate work, connect data, and govern access without giving up speed.</p>
+            <p>Today, our focus is building focused digital products — from merchant operations platforms to academic writing workspaces — that remove friction without giving up speed.</p>
           </div>
         </div>
       </section>
@@ -62,7 +62,7 @@ export default function AboutPage() {
         </div>
       </section>
       <section className={c.classes.sectionCompact} aria-label="Company facts">
-        <div className={c.classes.container}><div className={s.classes.statsGrid}><div className={s.classes.stat}><strong>3</strong><span>connected product lines</span></div><div className={s.classes.stat}><strong>1</strong><span>shared design philosophy</span></div><div className={s.classes.stat}><strong>100%</strong><span>outcome-focused delivery</span></div><div className={s.classes.stat}><strong>Global</strong><span>collaboration by default</span></div></div></div>
+        <div className={c.classes.container}><div className={s.classes.statsGrid}><div className={s.classes.stat}><strong>2</strong><span>connected product lines</span></div><div className={s.classes.stat}><strong>1</strong><span>shared design philosophy</span></div><div className={s.classes.stat}><strong>100%</strong><span>outcome-focused delivery</span></div><div className={s.classes.stat}><strong>Global</strong><span>collaboration by default</span></div></div></div>
       </section>
       <CallToAction />
     </PageFrame>
