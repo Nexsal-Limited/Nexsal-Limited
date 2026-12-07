@@ -28,7 +28,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${manrope.variable} ${spaceGrotesk.variable}`}>
-      <head><CriticalStyles /></head>
+      <head>
+        <CriticalStyles />
+        <meta name="google-site-verification" content="prd9y-pFtDKw-g-Yvs-NKu73J8Pr2FfV99zPSiV65_s" />
+      </head>
       <body className={s.classes.body}>
         <StyleRuntime />
         <a className={s.classes.skipLink} href="#main-content">Skip to content</a>
