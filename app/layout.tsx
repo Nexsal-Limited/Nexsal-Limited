@@ -11,17 +11,18 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", displa
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk", display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nexsal.com"),
+  metadataBase: new URL("https://nexsal.org"),
   title: { default: "NexSal | Connected systems for modern business", template: "%s | NexSal" },
   description: "NexSal designs connected products for operations, integrations, and governance so ambitious teams can move with clarity.",
-  keywords: ["business software", "workflow automation", "systems integration", "operations platform", "NexSal"],
+  keywords: ["business software", "workflow automation", "systems integration", "operations platform", "NexSal", "NexSal Limited", "nexsal limited", "NexSal Limited SL", "NexSal Sierra Leone", "SL digital companies", "Sierra leone digital companies"],
   openGraph: {
     title: "NexSal | Connected systems for modern business",
     description: "Digital systems that connect your work, people, and data.",
     type: "website",
     url: "/",
-    siteName: "NexSal",
+    siteName: "NexSal Limited",
   },
+  
   robots: { index: true, follow: true },
 };
 
