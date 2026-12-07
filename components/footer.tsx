@@ -27,7 +27,7 @@ export function Footer() {
           <div>
             <h2 className={s.classes.footerTitle}>Connect</h2>
             <address className={s.classes.footerLinks}>
-              <a href="mailto:hello@nexsal.com">hello@nexsal.com</a><span>Mon-Fri, 9:00-17:00</span><span>Working globally</span>
+              <a href="mailto:hello@nexsal.org">hello@nexsal.org</a><span>Mon-Fri, 9:00-17:00</span><span>Working globally</span>
             </address>
           </div>
         </div>

@@ -26,7 +26,7 @@ export default function ContactPage() {
           <div>
             <SectionHeading eyebrow="Contact" title="Let’s make the next step useful." copy="Share a little context and we’ll respond with relevant questions, not a generic sales sequence." />
             <address className={s.classes.contactInfo}>
-              <div className={s.classes.contactItem}><small>Email</small><strong><a href="mailto:hello@nexsal.com">hello@nexsal.com</a></strong></div>
+              <div className={s.classes.contactItem}><small>Email</small><strong><a href="mailto:hello@nexsal.org">hello@nexsal.org</a></strong></div>
               <div className={s.classes.contactItem}><small>Response time</small><strong>Within two business days</strong></div>
               <div className={s.classes.contactItem}><small>Availability</small><strong>Remote collaboration worldwide</strong></div>
             </address>
