@@ -22,6 +22,9 @@ export const metadata: Metadata = {
     url: "/",
     siteName: "NexSal Limited",
   },
+  alternates: {
+    canonical: '/'
+  }
   
   robots: { index: true, follow: true },
 };
@@ -32,6 +35,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <CriticalStyles />
         <meta name="google-site-verification" content="prd9y-pFtDKw-g-Yvs-NKu73J8Pr2FfV99zPSiV65_s" />
+        <link rel="canonical" href="https://nexsal.org" />
+
       </head>
       <body className={s.classes.body}>
         <StyleRuntime />
