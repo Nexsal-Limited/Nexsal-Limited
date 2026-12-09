@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
+import { products } from "@/utilities/content";
 import { componentStyles as c } from "@/utilities/styles/components.style";
 import { navigationStyles as s } from "@/utilities/styles/navigation.style";
 
@@ -10,12 +11,12 @@ export function Footer() {
         <div className={s.classes.footerGrid}>
           <div className={s.classes.footerBrand}>
             <Logo />
-            <p className={s.classes.footerText}>Digital systems that connect the work, people, and data behind ambitious businesses.</p>
+            <p className={s.classes.footerText}>Digital products built to make business operations and academic work more manageable.</p>
           </div>
           <nav aria-label="Product links">
             <h2 className={s.classes.footerTitle}>Products</h2>
             <div className={s.classes.footerLinks}>
-              <Link href="/products#nexflow">NexFlow</Link><Link href="/products#nexconnect">NexConnect</Link><Link href="/products#nexguard">NexGuard</Link>
+              {products.map((product) => <Link key={product.slug} href={`/products#${product.slug}`}>{product.name}</Link>)}
             </div>
           </nav>
           <nav aria-label="Company links">
