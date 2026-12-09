@@ -78,24 +78,24 @@ const structuredData = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "${siteUrl}/#organization",
+      "@id": siteUrl + "/#organization",
       name: "NexSal Limited",
       alternateName: "NexSal",
       url: siteUrl,
       logo: {
         "@type": "ImageObject",
-        url: "${siteUrl}/nexsal-logo.png",
+        url: siteUrl + "/nexsal-logo.png",
       },
       description: siteDescription,
       email: "hello@nexsal.org",
     },
     {
       "@type": "WebSite",
-      "@id": "${siteUrl}/#website",
+      "@id": siteUrl + "/#website",
       url: siteUrl,
       name: "NexSal Limited",
       publisher: {
-        "@id": "${siteUrl}/#organization",
+        "@id": siteUrl + "/#organization",
       },
       inLanguage: "en",
     },
