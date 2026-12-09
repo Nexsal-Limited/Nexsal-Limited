@@ -12,20 +12,19 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nexsal.org"),
-  title: { default: "NexSal | Connected systems for modern business", template: "%s | NexSal" },
-  description: "NexSal designs connected products for operations, integrations, and governance so ambitious teams can move with clarity.",
-  keywords: ["business software", "workflow automation", "systems integration", "operations platform", "NexSal", "NexSal Limited", "nexsal limited", "NexSal Limited SL", "NexSal Sierra Leone", "SL digital companies", "Sierra leone digital companies"],
+  title: { default: "NexSal | Digital products for business and research", template: "%s | NexSal" },
+  description: "NexSal builds practical digital products, including MerchantCore for business operations and ThesisFlow for academic research and writing.",
+  keywords: ["NexSal", "NexSal Limited", "MerchantCore", "ThesisFlow", "business software", "academic writing software", "Sierra Leone technology"],
   openGraph: {
-    title: "NexSal | Connected systems for modern business",
-    description: "Digital systems that connect your work, people, and data.",
+    title: "NexSal | Digital products for business and research",
+    description: "Meet MerchantCore and ThesisFlow, products built by NexSal.",
     type: "website",
     url: "/",
     siteName: "NexSal Limited",
   },
   alternates: {
-    canonical: '/'
-  }
-  
+    canonical: "/",
+  },
   robots: { index: true, follow: true },
 };
 
@@ -36,7 +35,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CriticalStyles />
         <meta name="google-site-verification" content="prd9y-pFtDKw-g-Yvs-NKu73J8Pr2FfV99zPSiV65_s" />
         <link rel="canonical" href="https://nexsal.org" />
-
       </head>
       <body className={s.classes.body}>
         <StyleRuntime />
